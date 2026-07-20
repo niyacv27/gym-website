@@ -4,6 +4,16 @@
 
 }
 
+
+/* hamburger */
+.menu-toggle{
+
+    display:none;
+    font-size:30px;
+    cursor:pointer;
+    color:white;
+}
+
 header{
      width: 100%;
      height: 60px;
@@ -619,3 +629,279 @@ footer h3{
     padding-left: 10px;
 }
 
+
+
+/* mobile responsiveness */
+
+@media (max-width:576px){
+
+    html{
+        scroll-behavior:smooth;
+    }
+
+    /* Header */
+
+   
+  .menu-toggle{
+        display:block;
+        font-size:30px;
+        color:white;
+        cursor:pointer;
+    }
+
+    header{
+        flex-wrap:wrap;
+    }
+
+    header nav{
+        width:100%;
+    }
+
+    header nav ul{
+        display:none;
+        flex-direction:column;
+        width:100%;
+        background:black;
+        margin-top:15px;
+    }
+
+    header nav ul.active{
+        display:flex;
+    }
+
+    header nav ul li{
+        text-align:center;
+        margin:12px 0;
+    }
+
+
+
+    /* Banner */
+
+    .bannerContent{
+        left:50%;
+        top:50%;
+        transform:translate(-50%,-50%);
+        text-align:center;
+        width:90%;
+    }
+
+    .bannerContent h1{
+        font-size:30px;
+    }
+
+    .bannerContent p{
+        font-size:16px;
+    }
+    .bannerContent button{
+       
+        margin-left: 150px;
+    }
+
+    /* Common Rows */
+
+    .row,
+    .row1,
+    .row2,
+    .row4,
+    .row5{
+        flex-direction:column;
+        align-items:center;
+    }
+
+    /* About */
+
+    #about img{
+        width:95%;
+        height:auto;
+        margin:20px auto;
+    }
+
+    #about p{
+        margin:20px;
+        font-size:15px;
+    }
+
+    /* Services */
+
+    .col2{
+        width:90%;
+        height:auto;
+    }
+
+    #service img{
+        width:100%;
+    }
+
+    /* Trainers */
+
+    .col3{
+        width:90%;
+        height:auto;
+        margin-bottom:20px;
+    }
+
+    #trainers img{
+        width:90%;
+        height:auto;
+        margin:15px auto;
+        display:block;
+    }
+
+    /* Plans */
+
+    .col4{
+        width:90%;
+        height:auto;
+        margin-bottom:30px;
+        padding-bottom:30px;
+    }
+
+    .plantag{
+        left:70%;
+    }
+
+    /* Testimonials */
+
+    #testimony{
+        min-height:auto;
+        padding-bottom:40px;
+    }
+
+    .row1{
+        height:auto;
+        gap:30px;
+    }
+
+    .col5{
+        width:90%;
+        margin-top:20px;
+    }
+
+    /* Gallery */
+
+    .col6 img{
+        width:90%;
+        height:auto;
+    }
+
+    /* Background */
+
+    #bgimage{
+        background-attachment:scroll;
+    }
+
+    .row3{
+        padding-top:200px;
+        text-align:center;
+    }
+
+    .row3 h1{
+        font-size:35px;
+    }
+
+    .row3 p{
+        font-size:18px;
+    }
+
+    /* Contact */
+
+    .row4{
+        padding:30px 20px;
+    }
+
+    .form-container{
+        width:90%;
+    }
+
+    .form-container .form-submit-btn{
+        width:100%;
+        justify-content:center;
+    }
+
+    
+
+
+    /* End */
+
+    .col8{
+        margin-top:40px;
+        width:90%;
+        text-align:center;
+    }
+
+    .col8 iframe{
+        width:100%;
+        height:220px;
+    }
+
+    footer h3{
+        text-align:center;
+        padding:15px;
+    }
+
+}
+
+
+/* tablet */
+
+@media (min-width:577px) and (max-width:992px){
+
+    header{
+        padding:10px 20px;
+    }
+
+    header h1{
+        font-size:24px;
+    }
+
+    .bannerContent{
+        left:55%;
+        top:45%;
+    }
+
+    .row,
+    .row1,
+    .row4{
+        flex-direction:column;
+    }
+
+    #about img{
+        width:90%;
+        height:auto;
+    }
+
+    .col2,
+    .col3,
+    .col4,
+    .col5{
+        width:80%;
+        margin-bottom:30px;
+    }
+
+    .col6 img{
+        width:300px;
+        height:auto;
+    }
+
+    .row3{
+        padding-top:250px;
+    }
+
+    .row3 h1{
+        font-size:45px;
+    }
+
+    .row3 p{
+        font-size:22px;
+    }
+
+    .form-container{
+        width:80%;
+    }
+
+    .col8{
+        margin-top:80px;
+    }
+
+}
